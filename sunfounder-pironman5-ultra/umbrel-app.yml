@@ -3,7 +3,7 @@ id: sunfounder-pironman5-ultra
 category: automation
 name: Pironman 5 Ultra
 icon: "https://raw.githubusercontent.com/sunfounder/umbrel-community-app-store/main/sunfounder-pironman5-ultra/icon.png"
-version: "1.4.2"
+version: "1.4.3"
 tagline: Aluminum case with PiPower 5 UPS, dual NVMe, tower cooling, OLED & RGB for Raspberry Pi 5
 description: |-
   Pironman 5 Ultra is SunFounder's aluminum case for Raspberry Pi 5 with the built-in
@@ -34,4 +34,4 @@ defaultPassword: ""
 deterministicPassword: false
 torOnly: false
 submitter: SunFounder
-releaseNotes: "Config sync: CLI and dashboard settings stay in sync without a service restart."
+releaseNotes: "Auto-installs the PiPower5 host driver hook on install (no manual setup on umbrelOS), writes sysfs settings (buzzer volume, shutdown threshold, buzzer test) again, and fixes the reboot button powering the machine off."
