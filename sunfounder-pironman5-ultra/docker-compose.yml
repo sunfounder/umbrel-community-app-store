@@ -2,17 +2,19 @@ version: "3.7"
 
 services:
   server:
-    image: sunfounder/pironman5:ultra-v1.4.2@sha256:13e89c788e460523aa2ad04fab3fee2933b3130447da49ca1dcc3473fa7fe57c
+    image: sunfounder/pironman5:ultra-v1.4.3@sha256:23c2c53d12770384d11399dc6b6b4db7c0ce094533ee0b1f074061c72f41bc85
     restart: on-failure
     network_mode: host
     pid: host
     privileged: true
     environment:
       CONFIG_PATH: /data/config.json
+      UMBREL_HOOK_DIR: /umbrel-custom-hooks
     volumes:
       - ${APP_DATA_DIR}/data:/data
       - /dev:/dev
       - /lib/modules:/lib/modules:ro
       - /:/host:ro
       - /proc:/proc:ro
-      - /sys:/sys:ro
+      - /sys:/sys
+      - /home/umbrel/umbrel/custom-hooks:/umbrel-custom-hooks
