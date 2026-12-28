@@ -2,7 +2,7 @@ version: "3.7"
 
 services:
   server:
-    image: sunfounder/pironman5:ultra-v1.4.3@sha256:23c2c53d12770384d11399dc6b6b4db7c0ce094533ee0b1f074061c72f41bc85
+    image: sunfounder/pironman5:ultra-v1.4.4@sha256:bfba1b253adc72118b36adc3abc6ab8210ffe00c82f2ef7bab5c86c5ef4acf7a
     restart: on-failure
     network_mode: host
     pid: host
